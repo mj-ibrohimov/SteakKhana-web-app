@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { productsAPI } from '../../services/api';
+import { productsAPI, API_BASE_URL } from '../../services/api';
 import FeaturedDishes from '../../components/FeaturedDishes/FeaturedDishes';
 import AboutSection from '../../components/AboutSection/AboutSection';
 import ProductCard from '../../components/ProductCard/ProductCard';
@@ -28,7 +28,7 @@ const Home = () => {
              if (p.image_url.startsWith('http') || p.image_url.startsWith('/assets')) {
                imageUrl = p.image_url;
              } else {
-               imageUrl = `http://localhost:8000${p.image_url.startsWith('/') ? '' : '/'}${p.image_url}`;
+               imageUrl = `${API_BASE_URL}${p.image_url.startsWith('/') ? '' : '/'}${p.image_url}`;
              }
            }
            

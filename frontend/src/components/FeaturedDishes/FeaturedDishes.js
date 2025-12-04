@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useApp } from '../../context/AppContext';
-import { productsAPI } from '../../services/api';
+import { productsAPI, API_BASE_URL } from '../../services/api';
 import ProductModal from '../ProductModal/ProductModal';
 import './FeaturedDishes.css';
 
@@ -34,8 +34,8 @@ const FeaturedDishes = () => {
               imageUrl = p.image_url;
             } else {
               // Ensure we don't double slashes if p.image_url has one and we add one, or vice versa
-              // Actually, standardizing on how Menu.js does it:
-              imageUrl = `http://localhost:8000${p.image_url.startsWith('/') ? '' : '/'}${p.image_url}`;
+              // Use the same backend base URL as the API client
+              imageUrl = `${API_BASE_URL}${p.image_url.startsWith('/') ? '' : '/'}${p.image_url}`;
             }
           }
 

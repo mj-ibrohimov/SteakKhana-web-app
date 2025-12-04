@@ -21,6 +21,7 @@ app.mount("/uploads", StaticFiles(directory="uploads"), name="uploads")
 origins = [
     "http://localhost:3000",
     "http://127.0.0.1:3000",
+    "https://steakkhana-web-app.onrender.com",
 ]
 
 app.add_middleware(
