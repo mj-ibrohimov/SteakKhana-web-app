@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "home": "Головна",
+    "menu": "Меню",
+    "about": "Про нас",
+    "contact": "Контакти",
+    "reserve": "Бронювання"
+  },
+  "header": {
+    "cart": "Кошик",
+    "account": "Акаунт"
+  },
+  "home": {
+    "hero_title": "Відчуйте узбецький смак по всьому світу.",
+    "hero_subtitle": "Автентичні страви з серця Центральної Азії — свіжі, де б ви не були.",
+    "view_menu": "Переглянути меню",
+    "featured_title": "Вибрані страви",
+    "menu_preview_title": "Меню",
+    "view_full_menu": "Переглянути повне меню"
+  },
+  "footer": {
+    "phone": "📞 +998 (77) 777-77-77",
+    "copyright": "© 2025 SteakKhana. Всі права захищені."
+  },
+  "product": {
+    "add_to_cart": "Додати в кошик",
+    "available": "В наявності",
+    "unavailable": "Немає в наявності",
+    "portion": "Порція",
+    "toppings": "Добавки",
+    "service_type": "Я хочу",
+    "time": "Час",
+    "delivery": "Доставка",
+    "pickup": "Самовивіз",
+    "regular": "Звичайна",
+    "big": "Велика",
+    "garlic_herb": "Часник-трави",
+    "blue_cheese": "Блакитний сир",
+    "gorgonzola": "Горгонзола",
+    "done": "Готово",
+    "go_to_cart": "Перейти в кошик"
+  },
+  "cart": {
+    "title": "Кошик",
+    "empty": "Ваш кошик порожній",
+    "continue_shopping": "Продовжити покупки",
+    "subtotal": "Підсумок",
+    "vat": "ПДВ",
+    "amount_incl_vat": "Сума з ПДВ",
+    "discount": "Знижка",
+    "delivery_fee": "Вартість доставки",
+    "total": "Всього",
+    "proceed_checkout": "Оформити"
+  },
+  "checkout": {
+    "title": "Оформлення замовлення",
+    "delivery_option": "Спосіб доставки",
+    "contact_info": "Контактна інформація",
+    "full_name": "Повне ім'я",
+    "phone": "Номер телефону",
+    "email": "Email",
+    "address": "Адреса доставки",
+    "order_date_time": "Дата та час замовлення",
+    "date": "Дата",
+    "time_slot": "Часовий інтервал",
+    "select_time": "Виберіть час",
+    "notes": "Примітки до замовлення (необов'язково)",
+    "place_order": "Зробити замовлення",
+    "processing": "Обробка...",
+    "success_title": "Замовлення успішно оформлено!",
+    "success_message": "Дякуємо за ваше замовлення. Ми надішлемо вам лист-підтвердження найближчим часом.",
+    "redirecting": "Перенаправлення в акаунт...",
+    "empty_cart": "Ваш кошик порожній",
+    "add_items": "Додайте товари в кошик перед оформленням."
+  },
+  "validation": {
+    "required": "Обов'язково",
+    "name_required": "Повне ім'я обов'язкове",
+    "name_length": "Ім'я має містити не менше 2 символів",
+    "phone_required": "Номер телефону обов'язковий",
+    "phone_invalid": "Будь ласка, введіть дійсний номер телефону",
+    "email_required": "Email обов'язковий",
+    "email_invalid": "Будь ласка, введіть дійсну електронну адресу",
+    "address_required": "Адреса доставки обов'язкова",
+    "address_length": "Будь ласка, вкажіть повну адресу",
+    "date_required": "Дата замовлення обов'язкова",
+    "date_past": "Дата замовлення не може бути в минулому",
+    "time_required": "Будь ласка, виберіть часовий інтервал",
+    "order_error": "Не вдалося оформити замовлення. Спробуйте ще раз."
+  },
+  "admin": {
+    "panel_title": "Адмін-панель",
+    "products": "Товари",
+    "discounts": "Знижки",
+    "promo_codes": "Промо-коди",
+    "regions": "ПДВ та Регіони",
+    "loading": "Завантаження...",
+    "product_catalog": "Каталог товарів",
+    "add_product": "Додати новий товар",
+    "product_name": "Назва товару",
+    "description": "Опис",
+    "base_price": "Базова ціна",
+    "category": "Категорія",
+    "image_url": "URL зображення",
+    "select_category": "Виберіть категорію",
+    "existing_products": "Існуючі товари",
+    "delete": "Видалити",
+    "discount_management": "Управління знижками",
+    "add_discount": "Додати нову знижку",
+    "min_amount": "Мінімальна сума",
+    "rate": "Ставка знижки (%)",
+    "current_discounts": "Поточні знижки",
+    "promo_management": "Управління промо-кодами",
+    "create_promo": "Створити новий промо-код",
+    "promo_code": "Промо-код",
+    "discount_percent": "Знижка (%)",
+    "valid_until": "Дійсний до",
+    "active_promos": "Активні промо-коди",
+    "region_settings": "Налаштування ПДВ та Регіонів",
+    "update_vat": "Оновити ПДВ регіону",
+    "region_code": "Код регіону",
+    "select_region": "Виберіть регіон",
+    "vat_rate": "Ставка ПДВ (%)",
+    "current_settings": "Поточні налаштування"
+  }
+}
+
+
+
+
+

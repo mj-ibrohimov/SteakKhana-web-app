@@ -1,0 +1,149 @@
+.menu-page {
+  min-height: calc(100vh - 80px);
+  background-color: #E8DCC8;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  flex: 1;
+}
+
+.menu-header {
+  margin-bottom: 3rem;
+}
+
+.menu-title {
+  text-align: center;
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #000;
+  margin: 0 0 2rem 0;
+}
+
+.title-emoji {
+  margin-left: 0.5rem;
+}
+
+/* Category Filter */
+.category-filter {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.category-btn {
+  padding: 0.75rem 2rem;
+  background-color: white;
+  border: 2px solid #2C5F3F;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2C5F3F;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.category-btn:hover {
+  background-color: #2C5F3F;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.category-btn.active {
+  background-color: #2C5F3F;
+  color: white;
+}
+
+/* Products Grid */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 3rem;
+  justify-items: center;
+}
+
+.no-products {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 4rem 2rem;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+/* Footer */
+.menu-footer {
+  background-color: #2C5F3F;
+  color: white;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  margin-top: auto;
+}
+
+.footer-phone {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1920px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 1400px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 968px) {
+  .menu-title {
+    font-size: 2.5rem;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .category-btn {
+    padding: 0.625rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-container {
+    padding: 2rem 1rem;
+  }
+
+  .menu-title {
+    font-size: 2rem;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .category-filter {
+    gap: 0.75rem;
+  }
+
+  .category-btn {
+    padding: 0.5rem 1.25rem;
+    font-size: 0.9rem;
+  }
+}
+

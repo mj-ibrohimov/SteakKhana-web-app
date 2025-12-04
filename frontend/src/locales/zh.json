@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "home": "首页",
+    "menu": "菜单",
+    "about": "关于我们",
+    "contact": "联系我们",
+    "reserve": "预订"
+  },
+  "header": {
+    "cart": "购物车",
+    "account": "账户"
+  },
+  "home": {
+    "hero_title": "体验全球正宗乌兹别克风味。",
+    "hero_subtitle": "来自中亚心脏的地道美食 —— 无论您身在何处，新鲜送达。",
+    "view_menu": "查看菜单",
+    "featured_title": "特色菜肴",
+    "menu_preview_title": "菜单",
+    "view_full_menu": "查看完整菜单"
+  },
+  "footer": {
+    "phone": "📞 +998 (77) 777-77-77",
+    "copyright": "© 2025 SteakKhana. 保留所有权利。"
+  },
+  "product": {
+    "add_to_cart": "加入购物车",
+    "available": "有货",
+    "unavailable": "缺货",
+    "portion": "份量",
+    "toppings": "配料",
+    "service_type": "我想要",
+    "time": "时间",
+    "delivery": "外送",
+    "pickup": "自提",
+    "regular": "常规",
+    "big": "大份",
+    "garlic_herb": "蒜香草本",
+    "blue_cheese": "蓝纹奶酪",
+    "gorgonzola": "戈贡佐拉奶酪",
+    "done": "完成",
+    "go_to_cart": "去购物车"
+  },
+  "cart": {
+    "title": "购物车",
+    "empty": "您的购物车是空的",
+    "continue_shopping": "继续购物",
+    "subtotal": "小计",
+    "vat": "增值税",
+    "amount_incl_vat": "含税总额",
+    "discount": "折扣",
+    "delivery_fee": "配送费",
+    "total": "总计",
+    "proceed_checkout": "去结账"
+  },
+  "checkout": {
+    "title": "结账",
+    "delivery_option": "配送方式",
+    "contact_info": "联系信息",
+    "full_name": "全名",
+    "phone": "电话号码",
+    "email": "电子邮箱",
+    "address": "配送地址",
+    "order_date_time": "订单日期和时间",
+    "date": "日期",
+    "time_slot": "时间段",
+    "select_time": "选择时间",
+    "notes": "订单备注（可选）",
+    "place_order": "提交订单",
+    "processing": "处理中...",
+    "success_title": "订单提交成功！",
+    "success_message": "感谢您的订购。我们将尽快向您发送确认邮件。",
+    "redirecting": "正在跳转至账户页面...",
+    "empty_cart": "您的购物车是空的",
+    "add_items": "请在结账前添加商品到购物车。"
+  },
+  "validation": {
+    "required": "必填",
+    "name_required": "全名是必填项",
+    "name_length": "全名至少需要2个字符",
+    "phone_required": "电话号码是必填项",
+    "phone_invalid": "请输入有效的电话号码",
+    "email_required": "电子邮箱是必填项",
+    "email_invalid": "请输入有效的电子邮箱地址",
+    "address_required": "配送地址是必填项",
+    "address_length": "请提供完整的地址",
+    "date_required": "订单日期是必填项",
+    "date_past": "订单日期不能是过去的时间",
+    "time_required": "请选择一个时间段",
+    "order_error": "提交订单失败。请重试。"
+  },
+  "admin": {
+    "panel_title": "管理面板",
+    "products": "产品",
+    "discounts": "折扣",
+    "promo_codes": "促销代码",
+    "regions": "增值税和地区",
+    "loading": "加载中...",
+    "product_catalog": "产品目录",
+    "add_product": "添加新产品",
+    "product_name": "产品名称",
+    "description": "描述",
+    "base_price": "基础价格",
+    "category": "类别",
+    "image_url": "图片链接",
+    "select_category": "选择类别",
+    "existing_products": "现有产品",
+    "delete": "删除",
+    "discount_management": "折扣管理",
+    "add_discount": "添加新折扣",
+    "min_amount": "最低金额",
+    "rate": "折扣率 (%)",
+    "current_discounts": "当前折扣",
+    "promo_management": "促销代码管理",
+    "create_promo": "创建新促销代码",
+    "promo_code": "促销代码",
+    "discount_percent": "折扣 (%)",
+    "valid_until": "有效期至",
+    "active_promos": "有效促销代码",
+    "region_settings": "增值税和地区设置",
+    "update_vat": "更新地区增值税",
+    "region_code": "地区代码",
+    "select_region": "选择地区",
+    "vat_rate": "增值税率 (%)",
+    "current_settings": "当前设置"
+  }
+}
+
+
+
+
+

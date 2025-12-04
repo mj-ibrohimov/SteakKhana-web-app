@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "menu": "Menyu",
+    "about": "Biz haqimizda",
+    "contact": "Aloqa",
+    "reserve": "Band qilish"
+  },
+  "header": {
+    "cart": "Savat",
+    "account": "Hisob"
+  },
+  "home": {
+    "hero_title": "O'zbek ta'mini dunyo bo'ylab his eting.",
+    "hero_subtitle": "Markaziy Osiyo yuragidan haqiqiy taomlar — qayerda bo'lsangiz ham, yangi holda yetkaziladi.",
+    "view_menu": "Menyuni ko'rish",
+    "featured_title": "Saralangan taomlar",
+    "menu_preview_title": "Menyu",
+    "view_full_menu": "To'liq menyuni ko'rish"
+  },
+  "footer": {
+    "phone": "📞 +998 (77) 777-77-77",
+    "copyright": "© 2025 SteakKhana. Barcha huquqlar himoyalangan."
+  },
+  "product": {
+    "add_to_cart": "Savatga qo'shish",
+    "available": "Mavjud",
+    "unavailable": "Mavjud emas",
+    "portion": "Porsiya",
+    "toppings": "Qo'shimchalar",
+    "service_type": "Men xohlayman",
+    "time": "Vaqt",
+    "delivery": "Yetkazib berish",
+    "pickup": "Olib ketish",
+    "regular": "Oddiy",
+    "big": "Katta",
+    "garlic_herb": "Sarimsoq-ko'kat",
+    "blue_cheese": "Moviy pishloq",
+    "gorgonzola": "Gorgonzola",
+    "done": "Tayyor",
+    "go_to_cart": "Savatga o'tish"
+  },
+  "cart": {
+    "title": "Xarid savati",
+    "empty": "Savatingiz bo'sh",
+    "continue_shopping": "Xaridni davom ettirish",
+    "subtotal": "Jami",
+    "vat": "QQS",
+    "amount_incl_vat": "QQS bilan jami",
+    "discount": "Chegirma",
+    "delivery_fee": "Yetkazib berish narxi",
+    "total": "Jami to'lov",
+    "proceed_checkout": "Rasmiylashtirish"
+  },
+  "checkout": {
+    "title": "Rasmiylashtirish",
+    "delivery_option": "Yetkazib berish turi",
+    "contact_info": "Aloqa ma'lumotlari",
+    "full_name": "To'liq ism",
+    "phone": "Telefon raqami",
+    "email": "Email",
+    "address": "Yetkazib berish manzili",
+    "order_date_time": "Buyurtma sanasi va vaqti",
+    "date": "Sana",
+    "time_slot": "Vaqt oralig'i",
+    "select_time": "Vaqtni tanlang",
+    "notes": "Buyurtma izohlari (ixtiyoriy)",
+    "place_order": "Buyurtma berish",
+    "processing": "Qayta ishlanmoqda...",
+    "success_title": "Buyurtma muvaffaqiyatli joylashtirildi!",
+    "success_message": "Buyurtmangiz uchun rahmat. Tez orada tasdiqlash xatini yuboramiz.",
+    "redirecting": "Hisobingizga yo'naltirilmoqda...",
+    "empty_cart": "Savatingiz bo'sh",
+    "add_items": "Rasmiylashtirishdan oldin savatga mahsulot qo'shing."
+  },
+  "validation": {
+    "required": "Majburiy",
+    "name_required": "To'liq ism kiritilishi shart",
+    "name_length": "Ism kamida 2 harfdan iborat bo'lishi kerak",
+    "phone_required": "Telefon raqami kiritilishi shart",
+    "phone_invalid": "Iltimos, to'g'ri telefon raqamini kiriting",
+    "email_required": "Email kiritilishi shart",
+    "email_invalid": "Iltimos, to'g'ri email manzilini kiriting",
+    "address_required": "Yetkazib berish manzili kiritilishi shart",
+    "address_length": "Iltimos, to'liq manzilni kiriting",
+    "date_required": "Buyurtma sanasi kiritilishi shart",
+    "date_past": "Buyurtma sanasi o'tmishda bo'lishi mumkin emas",
+    "time_required": "Iltimos, vaqt oralig'ini tanlang",
+    "order_error": "Buyurtmani joylashtirishda xatolik yuz berdi. Qayta urinib ko'ring."
+  },
+  "admin": {
+    "panel_title": "Admin Paneli",
+    "products": "Mahsulotlar",
+    "discounts": "Chegirmalar",
+    "promo_codes": "Promo kodlar",
+    "regions": "QQS va Hududlar",
+    "loading": "Yuklanmoqda...",
+    "product_catalog": "Mahsulot katalogi",
+    "add_product": "Yangi mahsulot qo'shish",
+    "product_name": "Mahsulot nomi",
+    "description": "Tavsif",
+    "base_price": "Asosiy narx",
+    "category": "Kategoriya",
+    "image_url": "Rasm URL",
+    "select_category": "Kategoriyani tanlang",
+    "existing_products": "Mavjud mahsulotlar",
+    "delete": "O'chirish",
+    "discount_management": "Chegirmalarni boshqarish",
+    "add_discount": "Yangi chegirma qo'shish",
+    "min_amount": "Minimal summa",
+    "rate": "Chegirma foizi (%)",
+    "current_discounts": "Joriy chegirmalar",
+    "promo_management": "Promo kodlarni boshqarish",
+    "create_promo": "Yangi promo kod yaratish",
+    "promo_code": "Promo kod",
+    "discount_percent": "Chegirma (%)",
+    "valid_until": "Amal qilish muddati",
+    "active_promos": "Faol promo kodlar",
+    "region_settings": "QQS va Hudud sozlamalari",
+    "update_vat": "Hudud QQSni yangilash",
+    "region_code": "Hudud kodi",
+    "select_region": "Hududni tanlang",
+    "vat_rate": "QQS stavkasi (%)",
+    "current_settings": "Joriy sozlamalar"
+  }
+}
+
+
+
+
+

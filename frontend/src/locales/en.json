@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About",
+    "contact": "Contact",
+    "reserve": "Reserve"
+  },
+  "header": {
+    "cart": "Cart",
+    "account": "Account"
+  },
+  "home": {
+    "hero_title": "Experience Uzbek Flavor, Worldwide.",
+    "hero_subtitle": "Authentic dishes from the heart of Central Asia — served fresh, wherever you are.",
+    "view_menu": "View Menu",
+    "featured_title": "Featured Dishes",
+    "menu_preview_title": "Menu",
+    "view_full_menu": "View Full Menu"
+  },
+  "footer": {
+    "phone": "📞 +998 (77) 777-77-77",
+    "copyright": "© 2025 SteakKhana. All rights reserved."
+  },
+  "product": {
+    "add_to_cart": "Add to cart",
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "portion": "Portion",
+    "toppings": "Toppings",
+    "service_type": "I want",
+    "time": "At this time",
+    "delivery": "Delivery",
+    "pickup": "Pick-up",
+    "regular": "Regular",
+    "big": "Big",
+    "garlic_herb": "Garlic-herb",
+    "blue_cheese": "Blue cheese",
+    "gorgonzola": "Gorgonzola",
+    "done": "Done",
+    "go_to_cart": "Go To Cart"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "continue_shopping": "Continue Shopping",
+    "subtotal": "Subtotal",
+    "vat": "VAT",
+    "amount_incl_vat": "Amount incl. VAT",
+    "discount": "Discount",
+    "delivery_fee": "Delivery Fee",
+    "total": "Total",
+    "proceed_checkout": "Proceed to Checkout"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "delivery_option": "Delivery Option",
+    "contact_info": "Contact Information",
+    "full_name": "Full Name",
+    "phone": "Phone Number",
+    "email": "Email",
+    "address": "Delivery Address",
+    "order_date_time": "Order Date & Time",
+    "date": "Date",
+    "time_slot": "Time Slot",
+    "select_time": "Select a time",
+    "notes": "Order Notes (Optional)",
+    "place_order": "Place Order",
+    "processing": "Processing...",
+    "success_title": "Order Placed Successfully!",
+    "success_message": "Thank you for your order. We'll send you a confirmation email shortly.",
+    "redirecting": "Redirecting to your account...",
+    "empty_cart": "Your cart is empty",
+    "add_items": "Add some items to your cart before checking out."
+  },
+  "validation": {
+    "required": "Required",
+    "name_required": "Full name is required",
+    "name_length": "Full name must be at least 2 characters",
+    "phone_required": "Phone number is required",
+    "phone_invalid": "Please enter a valid phone number",
+    "email_required": "Email is required",
+    "email_invalid": "Please enter a valid email address",
+    "address_required": "Delivery address is required",
+    "address_length": "Please provide a complete address",
+    "date_required": "Order date is required",
+    "date_past": "Order date cannot be in the past",
+    "time_required": "Please select a time slot",
+    "order_error": "Failed to place order. Please try again."
+  },
+  "admin": {
+    "panel_title": "Admin Panel",
+    "products": "Products",
+    "discounts": "Discounts",
+    "promo_codes": "Promo Codes",
+    "regions": "VAT & Regions",
+    "loading": "Loading...",
+    "product_catalog": "Product Catalog",
+    "add_product": "Add New Product",
+    "product_name": "Product Name",
+    "description": "Description",
+    "base_price": "Base Price",
+    "category": "Category",
+    "image_url": "Image URL",
+    "select_category": "Select category",
+    "existing_products": "Existing Products",
+    "delete": "Delete",
+    "discount_management": "Discount Management",
+    "add_discount": "Add New Discount",
+    "min_amount": "Minimum Amount",
+    "rate": "Discount Rate (%)",
+    "current_discounts": "Current Discounts",
+    "promo_management": "Promo Code Management",
+    "create_promo": "Create New Promo Code",
+    "promo_code": "Promo Code",
+    "discount_percent": "Discount (%)",
+    "valid_until": "Valid Until",
+    "active_promos": "Active Promo Codes",
+    "region_settings": "VAT & Region Settings",
+    "update_vat": "Update Region VAT",
+    "region_code": "Region Code",
+    "select_region": "Select region",
+    "vat_rate": "VAT Rate (%)",
+    "current_settings": "Current Settings"
+  }
+}
+
+
+
+
+

@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "home": "Басты бет",
+    "menu": "Мәзір",
+    "about": "Біз туралы",
+    "contact": "Байланыс",
+    "reserve": "Брондау"
+  },
+  "header": {
+    "cart": "Себет",
+    "account": "Аккаунт"
+  },
+  "home": {
+    "hero_title": "Әлем бойынша өзбек дәмін сезініңіз.",
+    "hero_subtitle": "Орталық Азияның жүрегінен шыққан нағыз тағамдар — қай жерде болсаңыз да жаңа піскен күйде.",
+    "view_menu": "Мәзірді көру",
+    "featured_title": "Таңдаулы тағамдар",
+    "menu_preview_title": "Мәзір",
+    "view_full_menu": "Толық мәзірді көру"
+  },
+  "footer": {
+    "phone": "📞 +998 (77) 777-77-77",
+    "copyright": "© 2025 SteakKhana. Барлық құқықтар қорғалған."
+  },
+  "product": {
+    "add_to_cart": "Себетке қосу",
+    "available": "Қолжетімді",
+    "unavailable": "Қолжетімсіз",
+    "portion": "Порция",
+    "toppings": "Қоспалар",
+    "service_type": "Мен қалаймын",
+    "time": "Уақыт",
+    "delivery": "Жеткізу",
+    "pickup": "Алып кету",
+    "regular": "Қалыпты",
+    "big": "Үлкен",
+    "garlic_herb": "Сарымсақ-шөп",
+    "blue_cheese": "Көк ірімшік",
+    "gorgonzola": "Горгондзола",
+    "done": "Дайын",
+    "go_to_cart": "Себетке өту"
+  },
+  "cart": {
+    "title": "Сауда себеті",
+    "empty": "Себетіңіз бос",
+    "continue_shopping": "Сауданы жалғастыру",
+    "subtotal": "Жиынтық",
+    "vat": "ҚҚС",
+    "amount_incl_vat": "ҚҚС-пен бірге",
+    "discount": "Жеңілдік",
+    "delivery_fee": "Жеткізу ақысы",
+    "total": "Барлығы",
+    "proceed_checkout": "Рәсімдеу"
+  },
+  "checkout": {
+    "title": "Рәсімдеу",
+    "delivery_option": "Жеткізу нұсқасы",
+    "contact_info": "Байланыс ақпараты",
+    "full_name": "Толық аты-жөні",
+    "phone": "Телефон нөмірі",
+    "email": "Email",
+    "address": "Жеткізу мекенжайы",
+    "order_date_time": "Тапсырыс күні мен уақыты",
+    "date": "Күн",
+    "time_slot": "Уақыт аралығы",
+    "select_time": "Уақытты таңдаңыз",
+    "notes": "Тапсырыс жазбалары (қосымша)",
+    "place_order": "Тапсырыс беру",
+    "processing": "Өңделуде...",
+    "success_title": "Тапсырыс сәтті қабылданды!",
+    "success_message": "Тапсырысыңыз үшін рахмет. Жақында растау хатын жібереміз.",
+    "redirecting": "Аккаунтыңызға бағытталуда...",
+    "empty_cart": "Себетіңіз бос",
+    "add_items": "Рәсімдеу алдында себетке заттар қосыңыз."
+  },
+  "validation": {
+    "required": "Міндетті",
+    "name_required": "Толық аты-жөні қажет",
+    "name_length": "Аты кемінде 2 әріптен тұруы керек",
+    "phone_required": "Телефон нөмірі қажет",
+    "phone_invalid": "Жарамды телефон нөмірін енгізіңіз",
+    "email_required": "Email қажет",
+    "email_invalid": "Жарамды email енгізіңіз",
+    "address_required": "Жеткізу мекенжайы қажет",
+    "address_length": "Толық мекенжайды енгізіңіз",
+    "date_required": "Тапсырыс күні қажет",
+    "date_past": "Тапсырыс күні өткен күн бола алмайды",
+    "time_required": "Уақыт аралығын таңдаңыз",
+    "order_error": "Тапсырысты орналастыру сәтсіз аяқталды. Қайталап көріңіз."
+  },
+  "admin": {
+    "panel_title": "Админ панелі",
+    "products": "Өнімдер",
+    "discounts": "Жеңілдіктер",
+    "promo_codes": "Промокодтар",
+    "regions": "ҚҚС және Аймақтар",
+    "loading": "Жүктелуде...",
+    "product_catalog": "Өнім каталогы",
+    "add_product": "Жаңа өнім қосу",
+    "product_name": "Өнім атауы",
+    "description": "Сипаттама",
+    "base_price": "Негізгі баға",
+    "category": "Санат",
+    "image_url": "Сурет URL",
+    "select_category": "Санатты таңдаңыз",
+    "existing_products": "Бар өнімдер",
+    "delete": "Жою",
+    "discount_management": "Жеңілдіктерді басқару",
+    "add_discount": "Жаңа жеңілдік қосу",
+    "min_amount": "Минималды сома",
+    "rate": "Жеңілдік мөлшерлемесі (%)",
+    "current_discounts": "Ағымдағы жеңілдіктер",
+    "promo_management": "Промокодтарды басқару",
+    "create_promo": "Жаңа промокод жасау",
+    "promo_code": "Промокод",
+    "discount_percent": "Жеңілдік (%)",
+    "valid_until": "Жарамдылық мерзімі",
+    "active_promos": "Белсенді промокодтар",
+    "region_settings": "ҚҚС және Аймақ параметрлері",
+    "update_vat": "Аймақ ҚҚС-ын жаңарту",
+    "region_code": "Аймақ коды",
+    "select_region": "Аймақты таңдаңыз",
+    "vat_rate": "ҚҚС мөлшерлемесі (%)",
+    "current_settings": "Ағымдағы параметрлер"
+  }
+}
+
+
+
+
+

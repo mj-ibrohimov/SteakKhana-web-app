@@ -1,0 +1,509 @@
+/* Account Page Layout */
+.account-page {
+  min-height: calc(100vh - 80px);
+  background-color: #f5f5f5;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.account-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Login / Signup Prompt Container */
+.login-prompt-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+.login-prompt {
+  background-color: white;
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.login-prompt:hover {
+  transform: translateY(-5px);
+}
+
+.login-prompt h2 {
+  font-size: 2.2rem;
+  color: #2D402C;
+  margin-bottom: 0.5rem;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.login-prompt p {
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.error-message {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  border: 1px solid #ef9a9a;
+}
+
+/* Auth Form */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  text-align: left;
+}
+
+.auth-form .form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.auth-form .form-group input {
+  width: 100%;
+  padding: 0.9rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth-form .form-group input:focus {
+  border-color: #2D402C;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(45, 64, 44, 0.1);
+}
+
+.login-btn {
+  background-color: #2D402C;
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.login-btn:hover {
+  background-color: #1e2b1d;
+  transform: translateY(-2px);
+}
+
+.login-btn:disabled {
+  background-color: #9ea79e;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Switch Auth Mode */
+.auth-switch {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+}
+
+.auth-switch p {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.switch-btn {
+  background: none;
+  border: none;
+  color: #2D402C;
+  font-weight: 700;
+  font-size: 1.05rem;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color 0.3s ease;
+}
+
+.switch-btn:hover {
+  color: #1e2b1d;
+}
+
+/* Account Header & Content (LoggedIn) */
+.account-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.user-avatar {
+  width: 80px;
+  height: 80px;
+  background-color: #2D402C;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  box-shadow: 0 4px 10px rgba(45, 64, 44, 0.2);
+}
+
+.user-info h1 {
+  font-size: 1.8rem;
+  color: #2D402C;
+  margin: 0 0 0.25rem 0;
+}
+
+.user-info p {
+  font-size: 1rem;
+  color: #666;
+  margin: 0;
+}
+
+.logout-btn {
+  background-color: #ffebee;
+  color: #c62828;
+  border: 1px solid #ffcdd2;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #c62828;
+  color: white;
+  border-color: #c62828;
+}
+
+/* Tabs */
+.account-content {
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.account-tabs {
+  display: flex;
+  border-bottom: 1px solid #eee;
+  background-color: #fafafa;
+}
+
+.tab {
+  flex: 1;
+  padding: 1.5rem;
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.tab:hover {
+  background-color: #f0f0f0;
+  color: #2D402C;
+}
+
+.tab.active {
+  color: #2D402C;
+  background-color: white;
+  border-bottom-color: #2D402C;
+}
+
+.tab-content {
+  padding: 2.5rem;
+}
+
+.tab-content h2 {
+  font-size: 1.8rem;
+  color: #2D402C;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #f5f5f5;
+  padding-bottom: 1rem;
+}
+
+/* Orders & Reservations */
+.orders-list, .reservations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.reservations-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.order-card, .reservation-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.order-card:hover, .reservation-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  border-color: #2D402C;
+}
+
+/* Order Card Specifics */
+.order-header, .reservation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.order-header h3, .reservation-header h3 {
+  margin: 0 0 0.3rem 0;
+  color: #2D402C;
+  font-size: 1.2rem;
+}
+
+.order-date {
+  color: #888;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.status-badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-confirmed, .status-completed {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-pending {
+  background-color: #fff3e0;
+  color: #ef6c00;
+}
+
+.status-cancelled {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.order-items {
+  margin-bottom: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #444;
+  font-size: 0.95rem;
+  padding: 0.5rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.item-qty {
+  font-weight: 600;
+  color: #2D402C;
+  margin-right: 0.5rem;
+}
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.order-type {
+  font-size: 0.9rem;
+  color: #666;
+  background-color: #f5f5f5;
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  text-transform: capitalize;
+}
+
+.order-total {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2D402C;
+}
+
+/* Reservation Details */
+.reservation-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: #555;
+}
+
+.detail-icon {
+  width: 32px;
+  height: 32px;
+  background-color: #f0f7f1;
+  color: #2D402C;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.detail-text strong {
+  display: block;
+  font-size: 0.8rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.1rem;
+}
+
+.detail-text span {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Profile Form */
+.profile-section {
+  max-width: 600px;
+}
+
+.profile-form .form-group input {
+  background-color: #fff;
+}
+
+.profile-form .form-group input:read-only {
+  background-color: #f9f9f9;
+  border-color: transparent;
+}
+
+.edit-profile-btn {
+  background-color: #2D402C;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.edit-profile-btn:hover {
+  background-color: #1e2b1d;
+}
+
+/* Admin Panel Redirect */
+.admin-redirect-section {
+  text-align: center;
+  padding: 3rem;
+}
+
+.admin-redirect-btn {
+  background-color: #2D402C;
+  color: white;
+  padding: 1rem 2.5rem;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.admin-redirect-btn:hover {
+  background-color: #1e2b1d;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .account-page {
+    padding: 1rem;
+  }
+  
+  .login-prompt {
+    padding: 2rem;
+  }
+  
+  .account-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .user-info {
+    flex-direction: column;
+  }
+  
+  .account-tabs {
+    flex-direction: column;
+  }
+  
+  .tab {
+    border-bottom: 1px solid #eee;
+    border-left: 3px solid transparent;
+  }
+  
+  .tab.active {
+    border-bottom-color: #eee;
+    border-left-color: #2D402C;
+  }
+  
+  .reservations-list {
+    grid-template-columns: 1fr;
+  }
+}
